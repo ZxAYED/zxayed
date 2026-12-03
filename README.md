@@ -53,7 +53,7 @@ I came to software engineering from **Physics**, which wired me to care deeply a
 #### Cloud, AI & Tooling
 | <img src="https://cdn.simpleicons.org/docker/C3A3EF" height="36" alt="Docker" /> | <img src="https://cdn.simpleicons.org/vercel/C3A3EF" height="36" alt="Vercel" /> | <img src="https://cdn.simpleicons.org/githubactions/C3A3EF" height="36" alt="GitHub Actions" /> | <img src="https://cdn.simpleicons.org/git/C3A3EF" height="36" alt="Git" /> | <img src="https://cdn.simpleicons.org/postman/C3A3EF" height="36" alt="Postman" /> | <img src="https://cdn.simpleicons.org/socketdotio/C3A3EF" height="36" alt="Socket.IO" /> | <img src="https://cdn.simpleicons.org/stripe/C3A3EF" height="36" alt="Stripe" /> | <img src="https://cdn.simpleicons.org/googlegemini/C3A3EF" height="36" alt="Google Gemini" /> |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Docker** | **Vercel** | **CI/CD** | **Git** | **Postman** | **Socket.IO** | **Stripe** | **Artifial Inteligence** |
+| **Docker** | **Vercel** | **CI/CD** | **Git** | **Postman** | **Socket.IO** | **Stripe** | **AI** |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Socket.IO-13101A?style=flat-square&logo=socketdotio&logoColor=C3A3EF" alt="Socket.IO" />
