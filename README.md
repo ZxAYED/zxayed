@@ -46,9 +46,9 @@ I came to software engineering from **Physics**, which wired me to care deeply a
 | **shadcn/ui** | **Framer Motion** | **TanStack Query** | **Zod** | **HTML5** | **CSS3** |
 
 #### Backend & Data
-| <img src="https://cdn.simpleicons.org/nodedotjs/C3A3EF" height="36" alt="Node.js" /> | <img src="https://cdn.simpleicons.org/nestjs/C3A3EF" height="36" alt="NestJS" /> | <img src="https://cdn.simpleicons.org/express/C3A3EF" height="36" alt="Express" /> | <img src="https://cdn.simpleicons.org/postgresql/C3A3EF" height="36" alt="PostgreSQL" /> | <img src="https://cdn.simpleicons.org/mongodb/C3A3EF" height="36" alt="MongoDB" /> | <img src="https://cdn.simpleicons.org/prisma/C3A3EF" height="36" alt="Prisma" /> | <img src="https://cdn.simpleicons.org/redis/C3A3EF" height="36" alt="Redis" /> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Node.js** | **NestJS** | **Express** | **PostgreSQL** | **MongoDB** | **Prisma** | **Redis** |
+| <img src="https://cdn.simpleicons.org/nodedotjs/C3A3EF" height="36" alt="Node.js" /> | <img src="https://cdn.simpleicons.org/nestjs/C3A3EF" height="36" alt="NestJS" /> | <img src="https://cdn.simpleicons.org/express/C3A3EF" height="36" alt="Express" /> | <img src="https://cdn.simpleicons.org/postgresql/C3A3EF" height="36" alt="PostgreSQL" /> | <img src="https://cdn.simpleicons.org/mongodb/C3A3EF" height="36" alt="MongoDB" /> | <img src="https://cdn.simpleicons.org/prisma/C3A3EF" height="36" alt="Prisma" /> | <img src="https://cdn.simpleicons.org/redis/C3A3EF" height="36" alt="Redis" /> | <img src="YOUR_BULLMQ_CLOUDINARY_URL" height="36" alt="BullMQ" /> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Node.js** | **NestJS** | **Express** | **PostgreSQL** | **MongoDB** | **Prisma** | **Redis** | **BullMQ** |
 
 #### Cloud, AI & Tooling
 | <img src="https://cdn.simpleicons.org/docker/C3A3EF" height="36" alt="Docker" /> | <img src="https://cdn.simpleicons.org/vercel/C3A3EF" height="36" alt="Vercel" /> | <img src="https://cdn.simpleicons.org/githubactions/C3A3EF" height="36" alt="GitHub Actions" /> | <img src="https://cdn.simpleicons.org/git/C3A3EF" height="36" alt="Git" /> | <img src="https://cdn.simpleicons.org/postman/C3A3EF" height="36" alt="Postman" /> | <img src="https://cdn.simpleicons.org/socketdotio/C3A3EF" height="36" alt="Socket.IO" /> | <img src="https://cdn.simpleicons.org/stripe/C3A3EF" height="36" alt="Stripe" /> | <img src="https://cdn.simpleicons.org/googlegemini/C3A3EF" height="36" alt="Google Gemini" /> |
