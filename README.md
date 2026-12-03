@@ -37,27 +37,23 @@ I came to software engineering from **Physics**, which wired me to care deeply a
 ### Tech Stack
 
 #### Frontend
-| <img src="https://skillicons.dev/icons?i=ts" height="38" /> | <img src="https://skillicons.dev/icons?i=js" height="38" /> | <img src="https://skillicons.dev/icons?i=react" height="38" /> | <img src="https://skillicons.dev/icons?i=nextjs" height="38" /> | <img src="https://skillicons.dev/icons?i=redux" height="38" /> | <img src="https://skillicons.dev/icons?i=tailwind" height="38" /> | <img src="https://skillicons.dev/icons?i=materialui" height="38" /> |
+| <img src="https://cdn.simpleicons.org/typescript/C3A3EF" height="36" alt="TypeScript" /> | <img src="https://cdn.simpleicons.org/javascript/C3A3EF" height="36" alt="JavaScript" /> | <img src="https://cdn.simpleicons.org/react/C3A3EF" height="36" alt="React" /> | <img src="https://cdn.simpleicons.org/nextdotjs/C3A3EF" height="36" alt="Next.js" /> | <img src="https://cdn.simpleicons.org/redux/C3A3EF" height="36" alt="Redux" /> | <img src="https://cdn.simpleicons.org/tailwindcss/C3A3EF" height="36" alt="Tailwind CSS" /> | <img src="https://cdn.simpleicons.org/mui/C3A3EF" height="36" alt="MUI" /> |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **TypeScript** | **JavaScript** | **React** | **Next.js** | **Redux** | **Tailwind** | **MUI** |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/shadcn%2Fui-13101A?style=flat-square&logo=shadcnui&logoColor=C3A3EF" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Framer_Motion-13101A?style=flat-square&logo=framer&logoColor=C3A3EF" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/TanStack_Query-13101A?style=flat-square&logo=reactquery&logoColor=C3A3EF" alt="TanStack Query" />
-  <img src="https://img.shields.io/badge/Zod-13101A?style=flat-square&logo=zod&logoColor=C3A3EF" alt="Zod" />
-  <img src="https://img.shields.io/badge/nuqs-13101A?style=flat-square&logoColor=C3A3EF" alt="nuqs" />
-</p>
+| <img src="https://cdn.simpleicons.org/shadcnui/C3A3EF" height="36" alt="shadcn/ui" /> | <img src="https://cdn.simpleicons.org/framer/C3A3EF" height="36" alt="Framer Motion" /> | <img src="https://cdn.simpleicons.org/reactquery/C3A3EF" height="36" alt="TanStack Query" /> | <img src="https://cdn.simpleicons.org/zod/C3A3EF" height="36" alt="Zod" /> | <img src="https://cdn.simpleicons.org/html5/C3A3EF" height="36" alt="HTML5" /> | <img src="https://cdn.simpleicons.org/css/C3A3EF" height="36" alt="CSS3" /> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **shadcn/ui** | **Framer Motion** | **TanStack Query** | **Zod** | **HTML5** | **CSS3** |
 
 #### Backend & Data
-| <img src="https://skillicons.dev/icons?i=nodejs" height="38" /> | <img src="https://skillicons.dev/icons?i=nestjs" height="38" /> | <img src="https://skillicons.dev/icons?i=express" height="38" /> | <img src="https://skillicons.dev/icons?i=postgres" height="38" /> | <img src="https://skillicons.dev/icons?i=mongodb" height="38" /> | <img src="https://skillicons.dev/icons?i=prisma" height="38" /> | <img src="https://skillicons.dev/icons?i=redis" height="38" /> |
+| <img src="https://cdn.simpleicons.org/nodedotjs/C3A3EF" height="36" alt="Node.js" /> | <img src="https://cdn.simpleicons.org/nestjs/C3A3EF" height="36" alt="NestJS" /> | <img src="https://cdn.simpleicons.org/express/C3A3EF" height="36" alt="Express" /> | <img src="https://cdn.simpleicons.org/postgresql/C3A3EF" height="36" alt="PostgreSQL" /> | <img src="https://cdn.simpleicons.org/mongodb/C3A3EF" height="36" alt="MongoDB" /> | <img src="https://cdn.simpleicons.org/prisma/C3A3EF" height="36" alt="Prisma" /> | <img src="https://cdn.simpleicons.org/redis/C3A3EF" height="36" alt="Redis" /> |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Node.js** | **NestJS** | **Express** | **PostgreSQL** | **MongoDB** | **Prisma** | **Redis** |
 
-#### Cloud & Tooling
-| <img src="https://skillicons.dev/icons?i=docker" height="38" /> | <img src="https://skillicons.dev/icons?i=aws" height="38" /> | <img src="https://skillicons.dev/icons?i=vercel" height="38" /> | <img src="https://skillicons.dev/icons?i=githubactions" height="38" /> | <img src="https://skillicons.dev/icons?i=git" height="38" /> | <img src="https://skillicons.dev/icons?i=postman" height="38" /> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **Docker** | **AWS** | **Vercel** | **CI/CD** | **Git** | **Postman** |
+#### Cloud, AI & Tooling
+| <img src="https://cdn.simpleicons.org/docker/C3A3EF" height="36" alt="Docker" /> | <img src="https://cdn.simpleicons.org/vercel/C3A3EF" height="36" alt="Vercel" /> | <img src="https://cdn.simpleicons.org/githubactions/C3A3EF" height="36" alt="GitHub Actions" /> | <img src="https://cdn.simpleicons.org/git/C3A3EF" height="36" alt="Git" /> | <img src="https://cdn.simpleicons.org/postman/C3A3EF" height="36" alt="Postman" /> | <img src="https://cdn.simpleicons.org/socketdotio/C3A3EF" height="36" alt="Socket.IO" /> | <img src="https://cdn.simpleicons.org/stripe/C3A3EF" height="36" alt="Stripe" /> | <img src="https://cdn.simpleicons.org/googlegemini/C3A3EF" height="36" alt="Google Gemini" /> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Docker** | **Vercel** | **CI/CD** | **Git** | **Postman** | **Socket.IO** | **Stripe** | **Artifial Inteligence** |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Socket.IO-13101A?style=flat-square&logo=socketdotio&logoColor=C3A3EF" alt="Socket.IO" />
