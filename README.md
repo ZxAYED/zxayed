@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://res.cloudinary.com/dhl04adhz/image/upload/ChatGPT_Image_Oct_3_2025_11_38_03_AM_cexo1d.png" alt="Zayed Iqbal Banner" />
+  <img src="https://res.cloudinary.com/dhl04adhz/image/upload/v1796279619/Gemini_Generated_Image_fmeqjkfmeqjkfmeq_plepnk.jpg" alt="Zayed Iqbal Banner" />
 </p>
 
 <p align="center">
