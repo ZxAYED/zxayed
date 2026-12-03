@@ -63,7 +63,7 @@ I came to software engineering from **Physics**, which wired me to care deeply a
   <img src="https://img.shields.io/badge/Socket.IO-13101A?style=flat-square&logo=socketdotio&logoColor=C3A3EF" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/BullMQ-13101A?style=flat-square&logo=redis&logoColor=C3A3EF" alt="BullMQ" />
   <img src="https://img.shields.io/badge/Stripe-13101A?style=flat-square&logo=stripe&logoColor=C3A3EF" alt="Stripe" />
-  <img src="https://img.shields.io/badge/Google_Gemini-13101A?style=flat-square&logo=googlegemini&logoColor=C3A3EF" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Google_Gemini-13101A?style=flat-square&logo=googlegemini&logoColor=C3A3EF" alt=" AI" />
 </p>
 
 ---
