@@ -3,3 +3,8 @@ temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
 node_modules
+
+# Keep local environment overrides untracked
+/.env
+/.env.local
+/.env.production
